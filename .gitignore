@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.streamlit/secrets.toml
+history.csv
+incident_log.csv
+.DS_Store
+
+# Training dataset — not needed by the deployed app, only by train_model.py
+Phishing_Email.csv
